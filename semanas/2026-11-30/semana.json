@@ -1,0 +1,30 @@
+{
+  "titulo": "Calendario de mercado · 30 nov – 4 dic",
+  "rango": "Semana del 30 de noviembre al 4 de diciembre",
+  "h1_inicio": "Elecciones, inflación y",
+  "h1_cursiva": "empleo",
+  "resumen_archivo": "Mayoría absoluta de PP y Vox, la inflación europea baja al 3,7 %, Inditex, Huang ante el Congreso y empleo en EE. UU.",
+  "entradilla": "España tiene <strong>nuevo Gobierno en camino</strong> tras las elecciones del domingo, la <strong>inflación europea baja más de lo esperado</strong> y el viernes llega el <strong>informe de empleo</strong>, el último gran dato antes de la Fed. Pulsa cada día para abrirlo.",
+  "con_que_quedarse": [
+    "El mercado español ha recibido el cambio de Gobierno <b>con calma</b>: el Ibex subió más de un 1 % al abrir y cerró plano. Ahora toca seguir la formación del Gobierno y la prima de riesgo.",
+    "<b>La inflación empieza a ceder en Europa</b>: España baja al 4,1 % y la eurozona al 3,7 %, sobre todo por la energía. Es una buena noticia para el BCE, aunque sigue lejos del 2 %.",
+    "En EE. UU., <b>la Fed subirá tipos casi con seguridad el 9 de diciembre</b>. El empleo del viernes dirá si un cuarto de punto basta.",
+    "La pregunta de la semana: <b>¿estamos ante el principio del fin de la inflación alta, o solo ante un respiro gracias al petróleo?</b>"
+  ],
+  "preguntas": [
+    "¿Qué esperaba el mercado?",
+    "¿Qué ha ocurrido realmente?",
+    "¿Y qué cambia después de conocerlo?"
+  ],
+  "pregunta_comunidad": {
+    "texto": "¿Qué creéis que pesará más esta semana?",
+    "opciones": [
+      "El cambio de Gobierno en España",
+      "La inflación europea",
+      "El informe de empleo de EE. UU.",
+      "Jensen Huang ante el Congreso",
+      "Inditex"
+    ]
+  },
+  "fuentes": "Bolsamanía, Finect, elDiario.es y Vozpópuli (elecciones y reacción del Ibex), Infobae/EFE, El Diario y euribor.com.es (OPEP+ y petróleo), euribor.com.es (cierre semanal, PIB y PCE), Invirtiendo desde el Teide (IPC de España), Eurostat vía El Debate, Infobae y Euronews (inflación de la eurozona), Trading Economics, Live Trading News, Clearbrook y Analysis Official (agenda y previsiones de EE. UU.), Axios, The Hill y The National (comparecencias de Jensen Huang), El Correo Gallego, Merca2 y Yahoo Finance (Inditex) y Forbes España (agenda española)."
+}

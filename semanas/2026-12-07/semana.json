@@ -1,0 +1,30 @@
+{
+  "titulo": "Calendario de mercado · 7 – 11 dic",
+  "rango": "Semana del 7 al 11 de diciembre",
+  "h1_inicio": "La última Fed del",
+  "h1_cursiva": "año",
+  "resumen_archivo": "La Fed sube tipos, Broadcom, IPC de EE. UU., Nvidia bajo presión y riesgo de cierre del Gobierno.",
+  "entradilla": "La <strong>Fed</strong> cierra el año con una subida casi segura, <strong>Broadcom</strong> pone a prueba la demanda de IA y el jueves llega el <strong>IPC</strong>. Todo con Nvidia otra vez bajo presión. Pulsa cada día para abrirlo.",
+  "con_que_quedarse": [
+    "La Fed sube tipos con <b>un mercado laboral que empieza a debilitarse</b>. Lo importante no es la subida de hoy, sino lo que diga sobre 2027.",
+    "La IA vuelve a dividir al mercado: <b>las dudas sobre los ingresos de OpenAI y los problemas de Nvidia</b> pesan, y Broadcom tiene la oportunidad de calmarlas o de agravarlas.",
+    "En Europa, el BCE se prepara para subir la semana que viene, aunque la inflación ya ha empezado a bajar.",
+    "La pregunta de la semana: <b>¿puede la Fed seguir subiendo tipos si el empleo ya ha empezado a caer?</b>"
+  ],
+  "preguntas": [
+    "¿Qué esperaba el mercado?",
+    "¿Qué ha ocurrido realmente?",
+    "¿Y qué cambia después de conocerlo?"
+  ],
+  "pregunta_comunidad": {
+    "texto": "¿Qué creéis que pesará más esta semana?",
+    "opciones": [
+      "La decisión de la Fed",
+      "Los resultados de Broadcom",
+      "El IPC de EE. UU.",
+      "La polémica de Nvidia",
+      "El cierre del Gobierno de EE. UU."
+    ]
+  },
+  "fuentes": "Finect, Bolsamanía y El Boletín (Fed y agenda), Sensei, Regards of Wall Street, Market Sunrise y The Weekend Spread (resumen de la semana pasada, Broadcom y Nvidia), Confirmado, Invirtiendo desde el Teide, Notiulti y El CEO (cierres del 7 y 8 de diciembre), FinScans (declaración de Tim Teter), Yahoo Finance, Admiral Markets y TIOmarkets (previsiones del IPC), CMS Investments (Banco de Canadá y financiación del Gobierno) y Economía Responsable (BCE)."
+}

@@ -1,0 +1,30 @@
+{
+  "titulo": "Calendario de mercado · 14 – 18 dic",
+  "rango": "Semana del 14 al 18 de diciembre",
+  "h1_inicio": "La semana de las",
+  "h1_cursiva": "subidas",
+  "resumen_archivo": "BCE, Banco de Inglaterra y Banco de Japón tras la subida de la Fed, Oracle, Micron y ventas minoristas.",
+  "entradilla": "Después de la Fed, ahora deciden el <strong>BCE</strong>, el <strong>Banco de Inglaterra</strong> y el <strong>Banco de Japón</strong>, y los tres podrían subir tipos. Todo tras una semana en la que el S&amp;P 500 cayó un 3,16 %. Pulsa cada día para abrirlo.",
+  "con_que_quedarse": [
+    "<b>Los grandes bancos centrales cierran el año subiendo tipos</b>. La Fed ya lo hizo, y el BCE, el Banco de Inglaterra y el Banco de Japón pueden seguirla en menos de 24 horas.",
+    "La bolsa estadounidense está <b>cerca de la corrección</b>, a un 10 % de su récord. La IA sigue dividiendo: Broadcom gusta, pero las dudas sobre la inversión en centros de datos no desaparecen.",
+    "El alivio viene del <b>petróleo</b>, con el WTI por debajo de 80 dólares, y del acuerdo en Washington que evita el cierre del Gobierno hasta marzo.",
+    "La pregunta de la semana: <b>¿cuánto más pueden subir los tipos sin frenar la economía?</b>"
+  ],
+  "preguntas": [
+    "¿Qué esperaba el mercado?",
+    "¿Qué ha ocurrido realmente?",
+    "¿Y qué cambia después de conocerlo?"
+  ],
+  "pregunta_comunidad": {
+    "texto": "¿Qué decisión creéis que moverá más el mercado esta semana?",
+    "opciones": [
+      "El BCE",
+      "El Banco de Inglaterra",
+      "El Banco de Japón",
+      "Los resultados de Micron",
+      "Las ventas minoristas de EE. UU."
+    ]
+  },
+  "fuentes": "CoinDesk, Euronews, FXEmpire y El Boletín (agenda de bancos centrales), Yardeni y News Beep (Banco de Inglaterra, ventas minoristas y Fed), Finexus y Vanderbilt Report (BCE, acuerdo en Washington y calendario), Babypips (cierre semanal, petróleo y bono), Economía Responsable (cierre del 10 de diciembre), XTB y Benzinga (IPC y Broadcom), NordFX y euribor.com.es (Tankan y Banco de Japón), Tickmill y El Boletín (Oracle y Micron)."
+}

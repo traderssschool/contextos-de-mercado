@@ -1,0 +1,30 @@
+{
+  "titulo": "Calendario de mercado · 21 – 25 dic",
+  "rango": "Semana del 21 al 25 de diciembre",
+  "h1_inicio": "La semana del",
+  "h1_cursiva": "PCE",
+  "resumen_archivo": "Semana corta de Navidad: inflación PCE, PIB final de EE. UU., cambios en el Nasdaq-100 y media sesión en Nochebuena.",
+  "entradilla": "Semana corta de Navidad, con un día que lo concentra todo: el <strong>miércoles</strong> salen a la vez la <strong>inflación PCE</strong>, el <strong>PIB</strong> y los pedidos de bienes duraderos. Llegamos tras un rebote del 3,3 % del S&amp;P 500. Pulsa cada día para abrirlo.",
+  "con_que_quedarse": [
+    "<b>El miércoles es el día clave</b>. La inflación PCE es la que más mira la Fed, y el mercado quiere saber si habrá otra subida en enero.",
+    "La bolsa pasó de la <b>corrección al rebote</b> en tres sesiones, pero el bono a 10 años sigue cerca del 5 % y el petróleo vuelve a subir por Oriente Medio.",
+    "Los bancos centrales cerraron el año subiendo: <b>el BCE al 2,75 % y el Banco de Japón al 1,5 %</b>. El Banco de Inglaterra se quedó a un voto de hacerlo.",
+    "Jueves y viernes, <b>poca liquidez</b>: media sesión en Nochebuena y mercados cerrados en Navidad.",
+    "La pregunta de la semana: <b>¿confirmará el PCE que la inflación se modera o dará argumentos a la Fed para seguir subiendo?</b>"
+  ],
+  "preguntas": [
+    "¿Qué esperaba el mercado?",
+    "¿Qué ha ocurrido realmente?",
+    "¿Y qué cambia después de conocerlo?"
+  ],
+  "pregunta_comunidad": {
+    "texto": "¿Qué creéis que pasará esta semana de Navidad?",
+    "opciones": [
+      "El PCE sale más alto de lo esperado",
+      "El PCE sale en línea o por debajo",
+      "La bolsa sigue rebotando hasta Navidad",
+      "El petróleo vuelve a meter tensión"
+    ]
+  },
+  "fuentes": "HeyGoTrade, Trading Economics, FinPip, Gold Sniper y Megabolsa (agenda de EE. UU. y Canadá, previsiones y horarios de Navidad), El Mapa Macro (BCE, Banco de Inglaterra, Banco de Japón, IPC de productores, ventas minoristas, Oracle y Micron), News Daily About Equities, The Glass Desk y Hyperdash (cierre semanal, VIX, bono y oro), euribor.com.es (petróleo, dólar y Oriente Medio), Financial Frontier (votación del Banco de Japón y Nike), Nasdaq vía Crypto Briefing y CoinCentral (cambios del Nasdaq-100), Novatos Trading Club y OCU (horarios de BME), FinanceCalendar (tipos de China)."
+}
